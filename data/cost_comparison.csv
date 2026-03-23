@@ -1,0 +1,5 @@
+workload,daily_active_hours,gpu_required,cost_per_hour_usd,always_on_daily_cost,event_driven_daily_cost,monthly_always_on,monthly_event_driven,use_case,spot_safe
+Nightly Feature Refresh Pipeline,0.65,True,3.2,76.8,2.08,2304.0,62.4,Batch,True
+Real-time Recommendation API,24,False,0.08,1.92,1.92,57.6,57.6,Real-time,False
+Weekly Model Retraining,0.571,True,3.2,76.8,1.829,2304.0,12.8,Batch,True
+On-demand Report Generation,0.5,False,0.1,2.4,0.05,72.0,1.5,On-demand,True
